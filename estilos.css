@@ -1,0 +1,474 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+
+/* =========================================
+   MENÚ DE NAVEGACIÓN
+========================================= */
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff6b00;
+}
+
+
+/* =========================================
+   PÁGINA DE INICIO
+========================================= */
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1565680018434-b513d5e5fd47")
+    center / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-contenido {
+    color: white;
+    max-width: 700px;
+}
+
+.hero-contenido h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-contenido p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.boton {
+    display: inline-block;
+    background-color: #ff6b00;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #e55f00;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SECCIÓN DE BIENVENIDA
+========================================= */
+
+.bienvenida {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.bienvenida h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.bienvenida p {
+    max-width: 800px;
+    margin: auto;
+}
+
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.servicios {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.servicios h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta h3 {
+    margin-bottom: 15px;
+    color: #ff6b00;
+}
+
+
+/* =========================================
+   TÍTULOS DE LAS PÁGINAS
+========================================= */
+
+.titulo-pagina {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #222;
+    color: white;
+}
+
+.titulo-pagina h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   MENÚ DE PLATILLOS
+========================================= */
+
+.categoria-menu {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.categoria-menu h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #ff6b00;
+}
+
+.tarjetas-menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.platillo {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.platillo h3 {
+    margin-bottom: 15px;
+}
+
+.platillo p {
+    margin-bottom: 20px;
+}
+
+.platillo span {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff6b00;
+}
+
+
+/* =========================================
+   PROMOCIONES
+========================================= */
+
+.promociones {
+    padding: 70px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-promocion {
+    background-color: white;
+    width: 320px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-promocion h3 {
+    color: #ff6b00;
+    margin-bottom: 15px;
+}
+
+.tarjeta-promocion p {
+    margin-bottom: 20px;
+}
+
+.tarjeta-promocion strong {
+    display: block;
+    font-size: 20px;
+}
+
+
+/* =========================================
+   SOBRE NOSOTROS
+========================================= */
+
+.sobre-nosotros {
+    padding: 70px 10%;
+    background-color: white;
+}
+
+.contenido-nosotros {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.contenido-nosotros h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.contenido-nosotros p {
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   MISIÓN Y VISIÓN
+========================================= */
+
+.mision {
+    padding: 70px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-info {
+    background-color: white;
+    width: 400px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-info h2 {
+    color: #ff6b00;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   VALORES
+========================================= */
+
+.valores {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.valores h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+
+/* =========================================
+   CONTACTO
+========================================= */
+
+.contacto {
+    padding: 70px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.informacion-contacto,
+.formulario-contacto {
+    background-color: white;
+    width: 450px;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.informacion-contacto h2,
+.formulario-contacto h2 {
+    margin-bottom: 25px;
+    color: #ff6b00;
+}
+
+.informacion-contacto p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+.formulario-contacto form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-contacto label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+}
+
+.formulario-contacto button {
+    background-color: #ff6b00;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario-contacto button:hover {
+    background-color: #e55f00;
+}
+
+
+/* =========================================
+   BOTONES DE REGRESO
+========================================= */
+
+.regresar {
+    padding: 40px 20px 70px;
+    text-align: center;
+}
+
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =========================================
+   DISEÑO PARA CELULARES
+========================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero-contenido h2 {
+        font-size: 32px;
+    }
+
+    .hero-contenido p {
+        font-size: 17px;
+    }
+
+    .informacion-contacto,
+    .formulario-contacto {
+        width: 100%;
+    }
+
+    .tarjeta-info {
+        width: 100%;
+    }
+
+}
